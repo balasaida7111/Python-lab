@@ -1,0 +1,8 @@
+astronauts = 4
+grade = 'A'
+fuel_level = 87.5
+ship_name = "Star Hopper"
+print("Integer:", astronauts)
+print("Character:", grade)
+print("Float:", fuel_level)
+print("String:", ship_name)
