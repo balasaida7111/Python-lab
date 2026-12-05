@@ -1,0 +1,9 @@
+import math
+
+angle = math.radians(60)
+
+print("Value of Pi:", math.pi)
+print("Square Root of 144:", math.sqrt(144))
+
+print("Cosine of 60:", round(math.cos(angle), 2))
+print("Sine of 60:", round(math.sin(angle), 2))
