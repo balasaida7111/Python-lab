@@ -1,0 +1,12 @@
+code = "42"
+speed = 9.8
+crew = 7
+
+print("Integer Conversion:", int(code))
+print("Float Conversion:", float(crew))
+print("Integer Conversion:", int(speed))
+
+print("String Conversion:", str(crew) + " crew members")
+
+print("ASCII Value:", ord('A'))
+print("Character:", chr(66))
