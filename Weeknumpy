@@ -1,0 +1,39 @@
+
+import numpy as np
+
+# Creating two 2D arrays
+A = np.array([[1, 2, 3],
+              [4, 5, 6]])
+
+B = np.array([[7, 8, 9],
+              [10, 11, 12]])
+
+print("Array A:")
+print(A)
+
+print("\nArray B:")
+print(B)
+
+# Indexing
+print("\nElement at row 0, column 1:", A[0, 1])
+
+# Slicing
+print("\nFirst row:", A[0, :])
+print("First column:", A[:, 0])
+
+# Arithmetic Operations
+print("\nAddition:")
+print(A + B)
+
+print("\nSubtraction:")
+print(A - B)
+
+print("\nMultiplication:")
+print(A * B)
+
+print("\nDivision:")
+print(A / B)
+
+# Transpose
+print("\nTranspose of Array A:")
+print(A.T)
